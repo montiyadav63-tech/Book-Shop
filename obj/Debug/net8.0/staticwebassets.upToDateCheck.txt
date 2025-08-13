@@ -1,0 +1,15 @@
+wwwroot\AuthorImage\2b00fe1e-912d-426a-8767-cb178692bb00.png
+wwwroot\AuthorImage\2c80de77-3a40-43dc-ae22-770bfc3cc081.jpg
+wwwroot\AuthorImage\3818ff72-8f73-44fc-bd4f-02213fcb6cf2.png
+wwwroot\AuthorImage\76ca20d1-09f3-40f7-b39e-b8e3e28c6793.png
+wwwroot\AuthorImage\8b30d27b-d7ce-4840-a141-720318b9a00e.png
+wwwroot\AuthorImage\a6275329-1f58-4d2e-88f2-483701e9412e.jpg
+wwwroot\AuthorImage\d8120459-a343-4f38-bf01-a16aa3f117fc.png
+wwwroot\AuthorImage\f850182d-17e3-45a2-91c2-78d9fc2d4880.png
+wwwroot\BookCover\5b644f25-aa2a-4ed9-8e73-1ba887585845.jpg
+wwwroot\BookCover\a163f17e-5257-40b9-b537-5d52529346f3.jpg
+wwwroot\BookCover\a5dadef2-2d38-498a-af84-b7019ce97e51.webp
+wwwroot\BookCover\b304d249-663b-4738-a406-cb2412da1edf.jpg
+wwwroot\BookCover\b805c316-1c2b-4f58-9d23-a9b43de14d9e.jpg
+wwwroot\BookCover\ba6abbc6-f802-46af-ad3c-9837b5bd465c.jpg
+wwwroot\BookCover\d236c286-b321-4e72-9b13-4cb2e5d4cb8f.jpg

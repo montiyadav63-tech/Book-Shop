@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\TechnologyKeeda.BookShop.API.props" />
+</Project>

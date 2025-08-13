@@ -1,0 +1,6 @@
+@TechnologyKeeda.BookShop.API_HostAddress = http://localhost:5202
+
+GET {{TechnologyKeeda.BookShop.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
